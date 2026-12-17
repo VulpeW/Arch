@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EquiScope — Happy Valley market replay</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg width="41" height="30" viewBox="0 0 41 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6" transform="skewX(-23) translate(6 0)"><rect x="2" y="3" width="32" height="24" rx="12"/><rect x="7" y="8" width="22" height="14" rx="7"/><path d="M13 15h22"/></g></svg>EquiScope</strong><button id="about">How to read</button><a href="https://github.com/VulpeW/Arch">GitHub ↗</a></nav></header>
+<main>
+<section class="heading"><div><h1>Happy Valley</h1><p>Market replay <em>·</em> 18 November 2026 <em>·</em> Hong Kong</p></div><div id="races" role="group" aria-label="Select race"></div></section>
+<div class="grid">
+<section class="panel">
+<div class="top"><div><span>Implied win probability</span><h2 id="leader"></h2></div>
+<select id="window" aria-label="Chart time range"><option value="300">Last 5 min</option><option selected value="900">Last 15 min</option><option value="3600">Last hour</option><option value="0">Full session</option></select></div>
+<div id="legend"></div>
+<div id="plot"><canvas aria-label="Win probabilities over time. Use the timeline to inspect each observation."></canvas></div>
+<div class="controls"><button id="toggle" aria-label="Play"></button><time id="clock"></time><input type="range" id="seek" step="0.001" aria-label="Replay time"><select id="speed" aria-label="Playback speed"><option value="1">1×</option><option value="5">5×</option><option selected value="15">15×</option><option value="60">60×</option><option value="300">300×</option></select></div>
+<div class="base"><span id="stamp"></span><span id="post"></span></div>
+</section>
+<aside><div class="fields"><b>Runner</b><span>Odds</span><span>Share</span></div><div id="rows"></div></aside>
+</div>
+<footer><span id="note"></span><span>Historical HKJC data · All times HKT</span></footer>
+</main>
+<dialog><button id="close" aria-label="Close">×</button><h2>Reading the replay</h2>
+<p>Each line follows one runner’s share of the win market. We divide its inverse decimal odds by the sum of all twelve inverse odds. These shares describe market expectations, not physical positions or model forecasts.</p>
+<p>Drag across the chart or use the slider. Bright lines show the past, faint lines show later observations. Select any runner to follow its line. The table uses the latest complete quote at or before the clock time.</p>
+<p>Windows end at the last complete sample before scheduled post. Gaps over two minutes are shaded and left blank. Race 5 ends early. Times are capture times, not official pool closing times.</p>
+<p>For research only. No wagering or betting advice.</p></dialog>
+<script src="quotes.js"></script><script src="app.js"></script>
+</html>

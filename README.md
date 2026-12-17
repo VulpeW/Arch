@@ -1,4 +1,20 @@
-# Real-time Sports Data and Probability Modelling
+# EquiScope · Happy Valley Market Replay
+
+## [▶ Launch the interactive demo](https://vulpew.github.io/Arch/)
+
+Press **Play** to see Danica’s Choice draw level with Savvy Brilliant at **22:46:55 HKT** and take the market lead 25 seconds later. The replay opens just before the turn in Race 9.
+
+[![Open the Happy Valley replay showing the final minutes of Race 9](docs/preview.png)](https://vulpew.github.io/Arch/)
+
+Explore all nine races from 18 November 2026. Drag across the chart, use the slider’s arrow keys to step through observations, or select a runner to isolate its line. Choose **Full session** to see gaps in collection. Playback ranges from 1× to 300×.
+
+The replay converts each recorded win price into a share of the total inverse odds. It tracks changes in market expectations independently of the fitted model below. The last complete pre-race observation sets the end of each replay. Race 5 coverage ends about 30 minutes early.
+
+[Replay source](docs/) · [Data preparation](racing-research/src/build-replay.py) · [Download the research archive](racing-research/data-and-process.zip)
+
+To run offline, open `docs/index.html` in a browser. To regenerate the replay data, run `python racing-research/src/build-replay.py` from the repository root.
+
+## Real-time sports data and probability modelling
 
 This project studies how to collect changing public sports data reliably, reconcile independent observations, and turn market-implied information into reproducible probability forecasts. Public Hong Kong racing records serve as a real-world dataset for exploring browser/API collection, missing-data detection, chronological validation and fault-tolerant cloud execution. AI assistance was used to develop and review the workflow.
 
@@ -32,7 +48,7 @@ Closing historical odds were used for training, while live predictions use earli
 
 ## Reproduce training
 
-Use Python 3.10 or later (standard library only):
+Extract `racing-research/data-and-process.zip` and run this command in the extracted folder with Python 3.10 or later (standard library only).
 
 ```sh
 python src/train-odds-model.py data/runners.csv
