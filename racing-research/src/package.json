@@ -1,0 +1,12 @@
+{
+  "name": "Racing research-prediction",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "probe": "node prediction-nov25.cjs --probe --race 8",
+    "collect": "node prediction-nov25.cjs"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "file": "data/api_observations.csv",
+    "bytes": 28436,
+    "sha256": "1834a8d5f59304d3b1e524078f7ae39115e0d227abc4d42a0e3f1c945738959f"
+  },
+  {
+    "file": "data/backup-runners.csv",
+    "bytes": 1275,
+    "sha256": "7ba411ac5d05b01f0e8c456f4d91ad527deac8d09c26909dd1f906e2655a27eb"
+  },
+  {
+    "file": "data/browser-snapshots.csv",
+    "bytes": 45841,
+    "sha256": "8fa4f0375c945c4c2f731003be70d59593f753d12cffcebb71a37ba50254da1d"
+  },
+  {
+    "file": "data/browser_snapshots.jsonl",
+    "bytes": 13313,
+    "sha256": "ee90c82d457f512a71d287bd2298dc4924bd33678f009585b4dbed7abc3954a6"
+  },
+  {
+    "file": "data/happy-valley-2026-11-25-prediction-roster.json",
+    "bytes": 25635,
+    "sha256": "44a0d8156b41b3dcb30b649888cf7a05764f216446bbb09a2b665f0292f4d44a"
+  },
+  {
+    "file": "data/hkjc-pre-pools-r1.json",
+    "bytes": 7371,
+    "sha256": "55b0d60871968c57ca355909ac24eab02a46ff73934ebc20dadec82d23c6f20a"
+  },
+  {
+    "file": "data/hkjc-pre-pools-r11.json",
+    "bytes": 7362,
+    "sha256": "918bd3c75b2cd2b0640b3718a043b05bfb21aca71a02f52b38031f38fb0b635b"
+  },
+  {
+    "file": "data/local-events.jsonl",
+    "bytes": 30437,
+    "sha256": "b118270795b25be48c983f06d56ce7b19b55a0c8a7e9854a19e79a7c43123782"
+  },
+  {
+    "file": "data/odds-2026-11-22-ST-reconciled.jsonl",
+    "bytes": 3528877,
+    "sha256": "87fa86420aa00feadbbedca9ddd2493c7cf19024bb75f7cd8c4537c59a807424"
+  },
+  {
+    "file": "data/odds-2026-11-22-ST-reconciliation-audit.json",
+    "bytes": 3975,
+    "sha256": "0cc12e2d6ceb8791aaf6789c116d4e35ee590381963438668bc8a6e7525ff815"
+  },
+  {
+    "file": "data/odds-2026-11-22-ST.jsonl",
+    "bytes": 3005758,
+    "sha256": "43cacbbc7665c8f80507c6bc4266ca3183318cf50bb3276d4d81eac3a513192f"
+  },
+  {
+    "file": "data/odds-observations.jsonl",
+    "bytes": 5759986,
+    "sha256": "b74c8adffa1b4ecf1dfd566e8bae0e73fe1b4d2fdf6f15ef686465ce77b547ca"
+  },
+  {
+    "file": "data/prediction-2026-11-25-events.jsonl",
+    "bytes": 26691,
+    "sha256": "ac9951f9a2b965e14cabede99f644f14ee70aacf90ce2e876b92a7b4a8db739e"
+  },
+  {
+    "file": "data/prediction-2026-11-25-predictions.csv",
+    "bytes": 619,
+    "sha256": "5b48134585d6c62d946004a052ead9ed97f0865fa681130324488974d29680aa"
+  },
+  {
+    "file": "data/prediction-race-1-prediction.json",
+    "bytes": 2414,
+    "sha256": "3fa76588570217abf31bf08ac4086593bfd5c1dee7af052d6a837b198a9d3ab9"
+  },
+  {
+    "file": "data/prediction-race-2-prediction.json",
+    "bytes": 2434,
+    "sha256": "0f97810d941857ee5efb2654b2ee3e2638cdbb9bba5062c7377dd04c99141f05"
+  },
+  {
+    "file": "data/prediction-race-3-prediction.json",
+    "bytes": 2434,
+    "sha256": "8a80e65f17b014764b145f5074faf5a73690a8d6a5d18c67021c9cce8a6f0a61"
+  },
+  {
+    "file": "data/prediction-race-4-prediction.json",
+    "bytes": 2454,
+    "sha256": "d7044287efb4fbaf343942b0595e467defd9362f0f1d9e04edb143ea7c8faedc"
+  },
+  {
+    "file": "data/prediction-race-5-prediction.json",
+    "bytes": 2434,
+    "sha256": "bc0ae045e543a73e8585050db714921a125552afb83fe9044c64a8e5028da77a"
+  },
+  {
+    "file": "data/prediction-race-6-prediction.json",
+    "bytes": 2427,
+    "sha256": "7c9f205be2c04a442ea698df77be9ce1383176b2b5318a6948202dcf17f95c30"
+  },
+  {
+    "file": "data/prediction-race-7-prediction.json",
+    "bytes": 2450,
+    "sha256": "e67786681a02e8001105a67b6614ed4ff15afe4d9710933240972e02708fa702"
+  },
+  {
+    "file": "data/prediction-race-8-prediction.json",
+    "bytes": 2409,
+    "sha256": "0079e817665f956a973b427130229c8218a7c099996275a8b29b4b0ce91da3e4"
+  },
+  {
+    "file": "data/prediction-race-9-prediction.json",
+    "bytes": 2434,
+    "sha256": "ea4950bbaf34cc29382abd465ce424308516668199ef3fb6efd88a8f90aad23d"
+  },
+  {
+    "file": "data/runners.csv",
+    "bytes": 3831396,
+    "sha256": "cfe7577f995163e11ef1b6aa04ab2c84bf0ddfd7e2910bca37028bea5c2e9176"
+  },
+  {
+    "file": "data/sha-tin-race-1.csv",
+    "bytes": 3918,
+    "sha256": "1c4e1afff5cc0f93e1cc76c5bf9fd618ed9e68987b6775f33107a12e18e4c2bf"
+  },
+  {
+    "file": "data/sha-tin-race-11.csv",
+    "bytes": 5695,
+    "sha256": "8e52ec281f79a198cfb6237319b29b6f6e7a46824a2dd6967825bb13a88ce508"
+  },
+  {
+    "file": "deployment/archive/prediction-resilience.yml",
+    "bytes": 1984,
+    "sha256": "5be12a429d4b5e0d5c3276ec0c12090c531a208c23a54c669b1326fb6b45fbef"
+  },
+  {
+    "file": "deployment/archive/prediction.yml",
+    "bytes": 5788,
+    "sha256": "428f6fa15ac653957fff635d18e4003a85fd1b56cf499f66c53e3efec2fa7b64"
+  },
+  {
+    "file": "docs/backup-collection-notes.md",
+    "bytes": 2789,
+    "sha256": "b719067e26212176ad5364de9cea633225e7b453804c2b88515ad1b22018e896"
+  },
+  {
+    "file": "docs/monitoring-prompt.md",
+    "bytes": 891,
+    "sha256": "e2284a7f074b60975bd241202933277ef0af90feef5d0d340fb470922ecaea17"
+  },
+  {
+    "file": "docs/process.md",
+    "bytes": 1795,
+    "sha256": "9283a2d52c86585ff8070fcaddae26e8c314a9558a88e8b1ceda97760248b8d0"
+  },
+  {
+    "file": "model/model-model-results.txt",
+    "bytes": 2331,
+    "sha256": "b057a648cd463eb1a29da9a4da1321bcac03e76b714c71b7d0aeb6af29049987"
+  },
+  {
+    "file": "model/odds-only-model.json",
+    "bytes": 957,
+    "sha256": "1394f340c6cc1b9cc3bc4166c3371dead8423f3fd4c8ae7d726331e7ebf3c458"
+  },
+  {
+    "file": "README.md",
+    "bytes": 3045,
+    "sha256": "0eebffdeea13975763f85330aac2106aa56096f3c937852d16ee92a9b6b106e2"
+  },
+  {
+    "file": "src/collect-sha-tin-nov22.cjs",
+    "bytes": 5365,
+    "sha256": "9bbbce9c9a1f75460fa6be747f113345fa21f338fe96e3e11df62a21950b7065"
+  },
+  {
+    "file": "src/collect_wp.py",
+    "bytes": 3215,
+    "sha256": "d063c59091b9b982adf03b3eb59a298f5d65b828d8f7d86dc1d51aca1e326535"
+  },
+  {
+    "file": "src/happy-valley-2026-11-25-prediction-roster.json",
+    "bytes": 25635,
+    "sha256": "44a0d8156b41b3dcb30b649888cf7a05764f216446bbb09a2b665f0292f4d44a"
+  },
+  {
+    "file": "src/make_tables.py",
+    "bytes": 2267,
+    "sha256": "264aa9ad2bc4a0ca312b473c06d0dde7bb53ff5233a2cdee2a9b8ca2622a2ffa"
+  },
+  {
+    "file": "src/observe-hkjc-odds.cjs",
+    "bytes": 3287,
+    "sha256": "676a6b15353c930c1c6c8044c76f8e968cae8f505fe21160935e445348bc0588"
+  },
+  {
+    "file": "src/odds-only-model.json",
+    "bytes": 957,
+    "sha256": "1394f340c6cc1b9cc3bc4166c3371dead8423f3fd4c8ae7d726331e7ebf3c458"
+  },
+  {
+    "file": "src/package.json",
+    "bytes": 258,
+    "sha256": "8ffba857bcff940088207b19ad6a51cfbcfa75d52a93dbc4b0db67a32f946dce"
+  },
+  {
+    "file": "src/pools.graphql",
+    "bytes": 996,
+    "sha256": "8b4d34618a50e8283472c8acefa95697ad1a72d2b9716a2fa2894cb61fd4e860"
+  },
+  {
+    "file": "src/prediction-nov25.cjs",
+    "bytes": 8010,
+    "sha256": "c8d271cd7b1ea105ecd5026c79695d150afca50e8510b922050319523caf4d67"
+  },
+  {
+    "file": "src/prediction-package.json",
+    "bytes": 258,
+    "sha256": "8ffba857bcff940088207b19ad6a51cfbcfa75d52a93dbc4b0db67a32f946dce"
+  },
+  {
+    "file": "src/reconcile-sha-tin.py",
+    "bytes": 4837,
+    "sha256": "a93da26622168eaaef8f022754e583220f4bcd95ec509de36159a2d28fd8b313"
+  },
+  {
+    "file": "src/report-hkjc-odds.py",
+    "bytes": 15034,
+    "sha256": "f39692f7e548df2fa9ba0602484ae82c70fc5800e2ce13dd72ab03a0203ad88c"
+  },
+  {
+    "file": "src/train-odds-model.py",
+    "bytes": 3344,
+    "sha256": "1788a737ccf5ee77d212a57511278988a5b657b9da38d2f7e069b7a9c0451986"
+  },
+  {
+    "file": "src/validate-prediction-output.cjs",
+    "bytes": 881,
+    "sha256": "b70e3860f92c794293e3017df44949fff8c57834ff685cf82238672c57d04c8a"
+  }
+]

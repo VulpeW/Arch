@@ -1,0 +1,39 @@
+Racing research Research project research stage
+
+The model is a race conditional logit with one fitted coefficient on log Win
+odds. The probability for runner i is odds_i^(-beta), divided by the sum of
+these values across the active field. The predicted winner is the runner with
+the highest probability. This implements Plan 1 and uses only a feature
+available on the live odds page.
+
+Research project supplied 983 races. The cleaner retained 972 races with positive
+numeric odds and exactly one outright winner, excluding 11 races. The meeting
+key is date, venue and race number. Brand number identifies a horse across
+races. Train/test membership is determined by date, preserving whole meetings.
+
+The chronological training partition contains 775 races. The test partition
+contains 197 races from June 21, 2026 onward. Its winner accuracy is 27.92%
+and its average race log loss is 2.06654. The normalized inverse-odds baseline
+has the same winner accuracy and log loss 2.06645. On 70 Happy Valley test
+races, model winner accuracy is 27.14%, with log loss 1.96353.
+
+After evaluation, the deployment model was refitted on all 972 usable races.
+Its beta is 1.05661267746259. Parameters and evaluation are saved in
+odds-only-model.json. Training uses only Python's standard library and incurs
+no LLM API calls.
+
+The positive fitted exponent preserves the favorite ordering. This model
+estimates probability calibration and offers no demonstrated gain in winner
+accuracy over the favorite. Results-page historical odds are closing prices.
+research stage uses fresh observations approximately five minutes before scheduled
+post, so validation with closing prices does not measure that timing gap.
+
+research stage runs on November 25, 2026, beginning at 17:45 HKT. It attempts each
+race from five minutes before its scheduled start, validates the field
+against the saved official roster, and saves a local prediction JSON and CSV summary.
+It requires current numerical odds and a page update within three minutes.
+Unexpected replacements cause a recorded error requiring roster refresh.
+The selected simulated bet is the predicted winner. Both runner number and
+brand number are retained in the prediction log for review.
+The user controls submission. The coursework deadline supplied by the user
+is November 27, 2026 at 23:59 HKT.

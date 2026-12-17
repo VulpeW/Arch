@@ -1,0 +1,173 @@
+name: research stage cloud predictions
+on:
+  push:
+    paths:
+      - 'Racing research-prediction/**'
+      - '.github/workflows/prediction.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '45 9 25 11 *'
+permissions:
+  contents: read
+concurrency:
+  group: prediction-${{ github.event_name }}
+  cancel-in-progress: false
+jobs:
+  preflight:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm install
+        working-directory: Racing research-prediction
+      - run: npx playwright install --with-deps chromium
+        working-directory: Racing research-prediction
+      - name: Verify live Race 8 and model
+        run: npm run probe
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-preflight
+          path: Racing research-prediction/results/
+          retention-days: 14
+  predictions:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify meeting date
+        run: test "$(TZ=Asia/Hong_Kong date +%F)" = "2026-11-25"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm install
+        working-directory: Racing research-prediction
+      - run: npx playwright install --with-deps chromium
+        working-directory: Racing research-prediction
+      - name: Prepare Race 1 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 1
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-1
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 2 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 2
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-2
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 3 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 3
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-3
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 4 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 4
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-4
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 5 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 5
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-5
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 6 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 6
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-6
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 7 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 7
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-7
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 8 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 8
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-8
+          path: Racing research-prediction/results/
+          retention-days: 14
+      - name: Prepare Race 9 prediction
+        if: success() || failure()
+        continue-on-error: true
+        run: node prediction-nov25.cjs --race 9
+        working-directory: Racing research-prediction
+        env:
+          PREDICTION_OUTPUT_DIR: results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prediction-through-race-9
+          path: Racing research-prediction/results/
+          retention-days: 14
+
+
